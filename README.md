@@ -21,6 +21,18 @@ The goal of this project is to build an analytics platform capable of analyzing:
 - payment efficiency
 - product funnel performance
 
+# Analytics Roadmap
+
+1. KPI Layer
+2. Revenue Analytics
+3. Customer Analytics
+4. Retention Analytics
+5. Funnel Analytics
+6. Operations Analytics
+7. Cohort Analysis
+8. Executive Dashboard
+9. Business Recommendations
+
 # Project Goals
 
 This project was designed to demonstrate:
