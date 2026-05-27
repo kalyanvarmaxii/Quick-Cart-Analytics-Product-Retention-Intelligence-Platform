@@ -33,6 +33,12 @@ This project was designed to demonstrate:
 - Executive dashboarding
 - Data-driven decision making
 
+  # Dashboard Preview
+
+## Executive Dashboard
+
+![Executive Dashboard](images/dashboard_screenshots/executive_dashboard.png)
+
 # Dataset Overview
 
 The project uses multiple relational datasets representing a quick-commerce ecosystem:
